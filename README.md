@@ -19,6 +19,6 @@ Jedes Residuum hat 17 Atome in der Reihenfolge:
 
 ```
 pip install numpy
-python make_polyQ.py
+python gen_polyQ.py
 ```
 Die Kettenlänge steht oben im Skript (`L = 20`) und kann beliebig variiert werden. Für die Bachelorarbeit mussten Ketten unterschiedlicher Länge erzeugt werden.
